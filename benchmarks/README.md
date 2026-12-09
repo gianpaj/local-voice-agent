@@ -6,6 +6,12 @@ Custom TTS model training, LoRA, dataset preparation and non-speech/animal-sound
 synthesis research live separately in
 [ideas/expressive-voice-models](https://github.com/gianpaj/ideas/tree/master/expressive-voice-models).
 
+## Nanbeige4.3-3B BF16 — 2026-12-09
+
+[Audited follow-up and complete evidence](companion-support-2026-11-07/results/nanbeige-3b-bf16-2026-12-09/RESULTS.md):
+**3.48/20 custom EQ, 10/10 retail, 17.79 retail decode tokens/s median, 12.52 GiB sampled GPU peak.**
+Same frozen tests, but newer runtime, F16 KV and no resident speech models; not a controlled VRAM/speed ranking.
+
 ## Qwen versus Nanbeige — 2026-11-07
 
 - [Audited quality comparison, failures and matching limits](companion-support-2026-11-07/COMPARISON.md)

@@ -2,6 +2,9 @@
 
 ## Recorded results
 
+**New follow-up:** [Nanbeige4.3-3B BF16 — 3.48/20 EQ, 10/10 retail, 12.52 GiB sampled peak](results/nanbeige-3b-bf16-2026-12-09/RESULTS.md).
+Historical Qwen/33B evidence below is unchanged; runtime, KV precision and speech-model residency differ.
+
 ![Qwen versus Nanbeige: average EQ rubric 4.30 vs 5.57 out of 20; retail 8 of 10 passed for each. Custom ten-case text pilots on separate scales.](assets/qwen-nanbeige-comparison.svg)
 
 - [Final matched comparison: scores, failures, coverage and voice restoration](COMPARISON.md)

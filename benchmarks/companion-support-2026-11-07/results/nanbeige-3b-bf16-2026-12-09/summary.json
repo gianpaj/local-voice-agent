@@ -1,0 +1,120 @@
+{
+  "candidate": "Nanbeige4.3-3B BF16",
+  "phase": "completed",
+  "date": "2026-12-09",
+  "eq_score": 3.4833333333333334,
+  "eq_scored": 10,
+  "eq_expected": 10,
+  "retail_passed": 10,
+  "retail_finished": 10,
+  "retail_expected": 10,
+  "candidate_calls": 139,
+  "candidate_budget_or_format_failures": 0,
+  "judge_calls": 68,
+  "judge_model": "gpt-6.1-sol",
+  "judge_effort": "xhigh",
+  "performance": {
+    "eq10": {
+      "first_content_seconds": {
+        "n": 38,
+        "mean": 0.3231326523665829,
+        "p50": 0.23015911149559543,
+        "p95": 0.7421252059633844,
+        "min": 0.07701820001238957,
+        "max": 0.8049460859911051
+      },
+      "wall_seconds": {
+        "n": 38,
+        "mean": 68.25180962413019,
+        "p50": 69.62196877950919,
+        "p95": 79.70880094224704,
+        "min": 45.9038632879965,
+        "max": 81.51619578301325
+      },
+      "decode_tokens_per_second": {
+        "n": 38,
+        "mean": 18.668729816384854,
+        "p50": 18.70542084913761,
+        "p95": 19.3234341436485,
+        "min": 17.748826977568466,
+        "max": 19.373551901381877
+      },
+      "prompt_processing_seconds": {
+        "n": 38,
+        "mean": 0.22499571052631578,
+        "p50": 0.19773449999999998,
+        "p95": 0.4004435999999999,
+        "min": 0.07271899999999999,
+        "max": 0.685177
+      },
+      "candidate_attempts": 38,
+      "tool_only_calls": 0
+    },
+    "retail10": {
+      "first_content_seconds": {
+        "n": 59,
+        "mean": 0.5061486510493817,
+        "p50": 0.264960266998969,
+        "p95": 1.351590908999786,
+        "min": 0.07475264198728837,
+        "max": 3.8005793119955342
+      },
+      "wall_seconds": {
+        "n": 101,
+        "mean": 11.44372825363379,
+        "p50": 6.831481642992003,
+        "p95": 35.206356194015825,
+        "min": 2.2239463129953947,
+        "max": 44.07806548199733
+      },
+      "decode_tokens_per_second": {
+        "n": 101,
+        "mean": 17.75148369206504,
+        "p50": 17.789580544681527,
+        "p95": 18.195533588406946,
+        "min": 16.914168794178657,
+        "max": 18.204984313019043
+      },
+      "prompt_processing_seconds": {
+        "n": 101,
+        "mean": 0.3079042475247525,
+        "p50": 0.079134,
+        "p95": 1.17646,
+        "min": 0.0628,
+        "max": 3.02856
+      },
+      "candidate_attempts": 101,
+      "tool_only_calls": 42
+    }
+  },
+  "peak_gpu_mib": 12824,
+  "peak_gpu_gib": 12.5234375,
+  "peak_gpu_sample": {
+    "utc": "2026-12-09T22:34:52.879129+00:00",
+    "gpu_used_mib": "12824",
+    "gpu_free_mib": "3127",
+    "host_available_kib": "15327920"
+  },
+  "resource_samples": 2305,
+  "minimum_host_available_gib": 14.278728485107422,
+  "gpu_baseline_mib": 2,
+  "resource_sample_seconds": 2,
+  "runtime_observations": [
+    "llama_model_loader: - type bf16:  156 tensors",
+    "print_info: model params          = 4.17 B",
+    "load_tensors: offloaded 45/45 layers to GPU",
+    "load_tensors:   CPU_Mapped model buffer size =   973.50 MiB",
+    "load_tensors:        CUDA0 model buffer size =  6980.03 MiB",
+    "llama_context:  CUDA_Host  output buffer size =     0.63 MiB",
+    "llama_kv_cache:      CUDA0 KV buffer size =  5632.00 MiB",
+    "sched_reserve:      CUDA0 compute buffer size =    29.75 MiB",
+    "sched_reserve:  CUDA_Host compute buffer size =    14.00 MiB"
+  ],
+  "historical_gpu_residency_matched": false,
+  "retail_config_differences_from_33b": [
+    "llm_agent"
+  ],
+  "official_leaderboard_score": false,
+  "voice_latency_measured": false,
+  "cleanup_verified": true
+}
