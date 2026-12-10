@@ -1,0 +1,9 @@
+{
+  "run_nanbeige_3b_q8.py": "884078c6445e7e48509203cb3f41bee39126f42b7a2805f4425a57b2483ec872",
+  "run_qwen_eq.py": "56c62265046de1b84023fa46fd960327bb3335463a91e2c11fb8ce2dd128d25e",
+  "nanbeige_provider.py": "611a7b1c61dc5dbdc7593ee5baf7fd0b6a0782618dcb61dc12451302fab4fc2b",
+  "run_qwen_retail.py": "e20ddfb0cd46afdda63b087adf31f95b2b31c53f5dc1337a2a37641aaed0f75a",
+  "codex_cli_judge.py": "f920c271b796d0e2ce66fbe6aef9628ce81c13c698917b17181dce57ce4ce537",
+  "grade_qwen_eq.py": "289f60785bb56775f9407b6bfb54a7c6bc6f27880396aabcd344ddb245bf659f",
+  "candidate_failure.py": "797adb629bdb621ee78b08a6a9fe810fbf0cb80617c7145d0179609d63be4396"
+}

@@ -1,5 +1,7 @@
 # Matched Qwen–Nanbeige companion/support pilot — final comparison
 
+> Follow-up: [Nanbeige4.3-3B BF16, 2026-12-09](results/nanbeige-3b-bf16-2026-12-09/RESULTS.md) scored 3.48/20 EQ and passed 10/10 retail. This document preserves the original two-model comparison.
+
 Completed 2026-11-07. These are **custom ten-case text pilots**, not official leaderboard scores or an audio evaluation.
 
 ## Headline results

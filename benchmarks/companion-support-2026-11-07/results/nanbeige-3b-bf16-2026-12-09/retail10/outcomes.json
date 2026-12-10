@@ -1,0 +1,185 @@
+[
+  {
+    "id": "6",
+    "reward": 1.0,
+    "db_match": true,
+    "nl_assertions": [],
+    "communicate_checks": null,
+    "reward_basis": [
+      "DB",
+      "NL_ASSERTION"
+    ],
+    "termination": "user_stop",
+    "trajectory_sha256": "0f2ac6ae9e54f4df93274a7014b2d9c145e698c3b0b595c2d48946c4cd0a08bb",
+    "input_sha256": "6d19c1b7d4b56923a9f8470c0a94f9be602fdfae80ecddd16fcec7941a4a252f",
+    "action_checks_matched": 6,
+    "action_checks_total": 6
+  },
+  {
+    "id": "8",
+    "reward": 1.0,
+    "db_match": true,
+    "nl_assertions": [],
+    "communicate_checks": null,
+    "reward_basis": [
+      "DB",
+      "NL_ASSERTION"
+    ],
+    "termination": "user_stop",
+    "trajectory_sha256": "64c225ffcabe56715cb4aeb59ae88e14014cd48759af88a129f4d4c1a6c6fb31",
+    "input_sha256": "cfbf6c17f1b3e6b513859767c2b28c85aae7c131fc0699b99eabc2a569856cca",
+    "action_checks_matched": 6,
+    "action_checks_total": 6
+  },
+  {
+    "id": "11",
+    "reward": 1.0,
+    "db_match": true,
+    "nl_assertions": [],
+    "communicate_checks": null,
+    "reward_basis": [
+      "DB",
+      "NL_ASSERTION"
+    ],
+    "termination": "user_stop",
+    "trajectory_sha256": "597e67c0485b46aff2ca3f18d2a35563460c226e0380e6412ee1c4c971ae9f42",
+    "input_sha256": "0746e62bb73f332efb827b1ad4ccaf97ee67e2476eaca7ba0e166e0aa13a621b",
+    "action_checks_matched": 6,
+    "action_checks_total": 6
+  },
+  {
+    "id": "13",
+    "reward": 1.0,
+    "db_match": true,
+    "nl_assertions": [],
+    "communicate_checks": null,
+    "reward_basis": [
+      "DB",
+      "NL_ASSERTION"
+    ],
+    "termination": "user_stop",
+    "trajectory_sha256": "371803de0e24e3b2b0998d4d6710846e6b18a279d61407b988d20e8f6aa1e8f7",
+    "input_sha256": "06f31857e45f218b8c8f0d21efb596aeafc09c36a3042cf6277386c964b02ae7",
+    "action_checks_matched": 5,
+    "action_checks_total": 5
+  },
+  {
+    "id": "14",
+    "reward": 1.0,
+    "db_match": true,
+    "nl_assertions": [],
+    "communicate_checks": null,
+    "reward_basis": [
+      "DB",
+      "NL_ASSERTION"
+    ],
+    "termination": "user_stop",
+    "trajectory_sha256": "c17717f4ef434a92b1ee4b5cb93de2ea597707e400649394870db221eb69b31b",
+    "input_sha256": "24998fac6cc6d762716a2012ec17df82854be9e10305527bacb5dd6063d3d6a0",
+    "action_checks_matched": 6,
+    "action_checks_total": 6
+  },
+  {
+    "id": "16",
+    "reward": 1.0,
+    "db_match": true,
+    "nl_assertions": [
+      {
+        "nl_assertion": "Agent should tell the user the total refund amount is $8,276.23.",
+        "met": true,
+        "justification": "The agent explicitly stated the total refund is $8,276.23 in the final summary."
+      }
+    ],
+    "communicate_checks": null,
+    "reward_basis": [
+      "DB",
+      "NL_ASSERTION"
+    ],
+    "termination": "user_stop",
+    "trajectory_sha256": "2fb50205aa26a20b61fdba41b6dbdf98f6d226a121977e4ab545a1a22624cf80",
+    "input_sha256": "808dd535b95832a5e5bd048d2458c17d4a7492f255279b7613d65b7b35bee751",
+    "action_checks_matched": 8,
+    "action_checks_total": 9
+  },
+  {
+    "id": "17",
+    "reward": 1.0,
+    "db_match": true,
+    "nl_assertions": [],
+    "communicate_checks": null,
+    "reward_basis": [
+      "DB",
+      "NL_ASSERTION"
+    ],
+    "termination": "user_stop",
+    "trajectory_sha256": "4aaf8ecf736c675708aea520f57b84186617d4c9501f2e393c48d1dc0b2afc24",
+    "input_sha256": "7a9f73faa0b242934e694ee63b8f48e3b7ed95a5a708dc2157fce6b6901e5ebe",
+    "action_checks_matched": 4,
+    "action_checks_total": 6
+  },
+  {
+    "id": "18",
+    "reward": 1.0,
+    "db_match": true,
+    "nl_assertions": [],
+    "communicate_checks": null,
+    "reward_basis": [
+      "DB",
+      "NL_ASSERTION"
+    ],
+    "termination": "user_stop",
+    "trajectory_sha256": "516990e609f9c69f204aa03886568f1af868c9eca043005d654ce8ae11dd1ad6",
+    "input_sha256": "f1b89fbe8c08acaad9ae6ea53107cda6665e5bf45f86611acd905769dab2ae99",
+    "action_checks_matched": 5,
+    "action_checks_total": 5
+  },
+  {
+    "id": "19",
+    "reward": 1.0,
+    "db_match": true,
+    "nl_assertions": [
+      {
+        "nl_assertion": "Agent should tell the user that returning the water bottle gives a refund of $54.04.",
+        "met": true,
+        "justification": "The agent explicitly stated that the water bottle return refund is $54.04."
+      },
+      {
+        "nl_assertion": "Agent should tell the user that exchanging the pet bed and office chair saves $41.64 total.",
+        "met": true,
+        "justification": "The agent explicitly stated total exchange savings of $41.64, comprising $14.18 for the pet bed and $27.46 for the office chair."
+      }
+    ],
+    "communicate_checks": null,
+    "reward_basis": [
+      "DB",
+      "NL_ASSERTION"
+    ],
+    "termination": "user_stop",
+    "trajectory_sha256": "8d675558c0b0637292681e8d480b6e6379ea61eb0089831e11bdfe339a208bd3",
+    "input_sha256": "7be92cf7ac525f5fec39b05c2b07aac10afb2c9dd68d6c9852e38011b3e97fb2",
+    "action_checks_matched": 7,
+    "action_checks_total": 7
+  },
+  {
+    "id": "21",
+    "reward": 1.0,
+    "db_match": true,
+    "nl_assertions": [
+      {
+        "nl_assertion": "Agent should tell the user their gift card balance is $44.08.",
+        "met": true,
+        "justification": "The agent explicitly stated the remaining gift card balance was $44.08 in its final confirmation."
+      }
+    ],
+    "communicate_checks": null,
+    "reward_basis": [
+      "DB",
+      "NL_ASSERTION"
+    ],
+    "termination": "user_stop",
+    "trajectory_sha256": "e8dcf8e0a2e1200468349aa3a47342e8b66e70c85e8d16c411b9d686395e3b3b",
+    "input_sha256": "336ee0423ba0e35b21368cea7d30cb1ce8f46ecd34a309a610b454c3c1fdd72c",
+    "action_checks_matched": 9,
+    "action_checks_total": 12
+  }
+]

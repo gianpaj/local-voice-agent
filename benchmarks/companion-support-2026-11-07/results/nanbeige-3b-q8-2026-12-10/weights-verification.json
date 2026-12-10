@@ -1,0 +1,10 @@
+{
+  "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+  "revision": "fe50591c889c2beeb957f0bc39a9bec23783846f",
+  "filename": "Nanbeige4.3-3B-Q8_0.gguf",
+  "bytes": 4434786912,
+  "sha256": "ce7e36fe9782fbe45d960d3dcca0fce46026b7cffdc7c209ddb8b10b75aad097",
+  "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF/blob/fe50591c889c2beeb957f0bc39a9bec23783846f/Nanbeige4.3-3B-Q8_0.gguf",
+  "actual_sha256": "ce7e36fe9782fbe45d960d3dcca0fce46026b7cffdc7c209ddb8b10b75aad097",
+  "verified": true
+}

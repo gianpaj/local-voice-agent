@@ -1,0 +1,52 @@
+{
+  "metric": "Whole retail simulation duration until conversation end, not necessarily task success",
+  "unit": "seconds",
+  "direction": "lower is faster",
+  "includes": [
+    "local candidate generation",
+    "customer-simulator waits",
+    "benchmark tool execution"
+  ],
+  "excludes": [
+    "post-task grading",
+    "STT/TTS/audio"
+  ],
+  "cohort": "All ten frozen retail tasks per run, including failed outcomes",
+  "p95_method": "Linear interpolation at 0.95 * (n - 1); not a confidence interval",
+  "x_axis": "Recorded runs in date/run-ID order; categorical, not a continuous size/precision axis",
+  "source_csv_sha256": "b5e0c784b5aca6ff9092492a6103333a57950a83139c76e4a9916bc4b866b953",
+  "runs": [
+    {
+      "run_id": "nanbeige-3b-bf16-2026-12-09",
+      "run_date": "2026-12-09",
+      "model": "Nanbeige4.3-3B",
+      "quantization": "BF16",
+      "runtime": "b13019",
+      "context_tokens": "32768",
+      "kv_cache": "F16",
+      "thinking": "off",
+      "tasks": 10,
+      "passed": 10,
+      "mean_seconds": 167.07215307749865,
+      "p95_seconds": 232.5316314291005,
+      "min_seconds": 82.41771864899783,
+      "max_seconds": 236.752015784994
+    },
+    {
+      "run_id": "nanbeige-3b-q8-2026-12-10",
+      "run_date": "2026-12-10",
+      "model": "Nanbeige4.3-3B",
+      "quantization": "Q8_0",
+      "runtime": "b13019",
+      "context_tokens": "32768",
+      "kv_cache": "F16",
+      "thinking": "off",
+      "tasks": 10,
+      "passed": 8,
+      "mean_seconds": 145.1250037004007,
+      "p95_seconds": 255.88057661490734,
+      "min_seconds": 72.5502741499804,
+      "max_seconds": 319.8288094140007
+    }
+  ]
+}

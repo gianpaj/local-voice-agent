@@ -2,6 +2,20 @@
 
 ## Recorded results
 
+### Growing task-duration chart
+
+![Mean and p95 whole-retail-task duration across recorded runs, with failure-inclusive denominators and pass counts.](assets/task-completion-timing.svg)
+
+[Append CSV rows and regenerate the chart](task-completion-timing/README.md) ·
+[Task CSV](task-completion-timing/task-results.csv) · [Run-summary CSV](task-completion-timing/run-summary.csv)
+
+
+**8-bit follow-up:** [Nanbeige4.3-3B Q8_0 — 3.75/20 EQ, 8/10 retail, 30.01 retail decode tokens/s and 9.31 GiB peak](results/nanbeige-3b-q8-2026-12-10/RESULTS.md).
+Same F16 KV/runtime/settings as BF16; interactive histories still differ.
+
+**New follow-up:** [Nanbeige4.3-3B BF16 — 3.48/20 EQ, 10/10 retail, 12.52 GiB sampled peak](results/nanbeige-3b-bf16-2026-12-09/RESULTS.md).
+Historical Qwen/33B evidence below is unchanged; runtime, KV precision and speech-model residency differ.
+
 ![Qwen versus Nanbeige: average EQ rubric 4.30 vs 5.57 out of 20; retail 8 of 10 passed for each. Custom ten-case text pilots on separate scales.](assets/qwen-nanbeige-comparison.svg)
 
 - [Final matched comparison: scores, failures, coverage and voice restoration](COMPARISON.md)
