@@ -6,6 +6,13 @@ Custom TTS model training, LoRA, dataset preparation and non-speech/animal-sound
 synthesis research live separately in
 [ideas/expressive-voice-models](https://github.com/gianpaj/ideas/tree/master/expressive-voice-models).
 
+## Growing whole-task timing chart
+
+![Mean and p95 whole-retail-task duration: all attempts included, pass counts shown.](companion-support-2026-11-07/assets/task-completion-timing.svg)
+
+[Append task rows to CSV and regenerate](companion-support-2026-11-07/task-completion-timing/README.md).
+Includes customer-simulator/tool time, excludes grading/audio; not a single-call or success-only metric.
+
 ## Nanbeige4.3-3B Q8_0 — 2026-12-10
 
 [Audited 8-bit follow-up versus BF16](companion-support-2026-11-07/results/nanbeige-3b-q8-2026-12-10/RESULTS.md):
