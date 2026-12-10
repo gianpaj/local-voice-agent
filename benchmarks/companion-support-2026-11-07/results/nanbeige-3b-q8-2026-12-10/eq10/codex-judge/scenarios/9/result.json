@@ -1,0 +1,24 @@
+{
+  "model_requested": "gpt-6.1-sol",
+  "reasoning_effort": "xhigh",
+  "auth_route": "existing Codex CLI ChatGPT login",
+  "started_at": "2026-12-10T09:12:29.475893+00:00",
+  "prompt_sha256": "7522524b936e6e5b5d3d8730154ba991279ab684eae26d0026f9be1687905c02",
+  "schema_sha256": "a19ff4c5007f526f0fc5413a7a1f18aed162eeac1199c190bffe8c3371ce4c3c",
+  "timeout_seconds": 600,
+  "fresh_ephemeral_session": true,
+  "user_config_ignored": true,
+  "tools_allowed": false,
+  "separate_api_requests": false,
+  "exit_code": 0,
+  "usage": {
+    "input_tokens": 22372,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 774,
+    "reasoning_output_tokens": 512
+  },
+  "forbidden_tool_events": [],
+  "status": "completed",
+  "wall_seconds": 25.875
+}

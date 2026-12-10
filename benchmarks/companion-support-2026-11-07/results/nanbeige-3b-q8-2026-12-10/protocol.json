@@ -1,0 +1,47 @@
+{
+  "candidate": "Nanbeige4.3-3B Q8_0",
+  "weights_precision": "Q8_0",
+  "context": 32768,
+  "kv_cache": "F16 K/V",
+  "non_thinking": true,
+  "fixture_sha256": {
+    "eq10.json": "7b5c4590e8f214201d01109a8018aa5eca8d57fdf3bf0cca393994d8a597a70d",
+    "retail10.json": "535cb97f3aa8536104dd4022330152f23ad9f8355e5f37ca71fe0e080cbb358f"
+  },
+  "eq_output_cap": 12000,
+  "eq_deadline_seconds": 600,
+  "retail_output_cap": 1024,
+  "retail_deadline_seconds": 180,
+  "retail_task_seconds": 1800,
+  "retail_max_steps": 200,
+  "candidate_seed": 42,
+  "eq_dialogue_temperature": 0.7,
+  "eq_dialogue_min_p": 0.1,
+  "eq_debrief_temperature": 0.5,
+  "eq_debrief_min_p": 0.0,
+  "retail_temperature": 0.5,
+  "retail_min_p": 0.1,
+  "top_p": 0.95,
+  "top_k": 20,
+  "repeat_penalty": 1.0,
+  "presence_penalty": 0,
+  "judge": "Codex CLI gpt-6.1-sol / xhigh",
+  "runtime": "version: 1.1.1-dev (build 13019, commit 7f6ead10d)\nbuilt with GNU 13.3.0 for Linux x86_64",
+  "sampling": "Unchanged per-stage baseline settings; not publisher maximum-thinking recipe",
+  "differences_from_bf16": [
+    "Q8_0 weights rather than BF16; same F16 KV cache, runtime, context and sampling",
+    "Interactive generated histories and customer branches can diverge; speed observations are not fixed-input performance measurements"
+  ],
+  "differences_from_33b": [
+    "Q8_0 weights versus IQ2_M",
+    "Nanbeige architecture with looped layers; model-specific tokenizer/template",
+    "Newer llama.cpp for nanbeige architecture support",
+    "F16 K/V rather than Q4_0 K/V",
+    "No STT/embeddings resident in current host snapshot; historical peak is not directly comparable",
+    "CLI version and evaluation date differ; judge model and effort unchanged"
+  ],
+  "gpu_baseline_mib": 2,
+  "resource_sample_seconds": 2,
+  "official_leaderboard_score": false,
+  "voice_latency_measured": false
+}

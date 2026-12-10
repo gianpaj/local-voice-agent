@@ -1,0 +1,146 @@
+{
+  "candidate": "Nanbeige4.3-3B Q8_0",
+  "phase": "completed",
+  "date": "2026-12-10",
+  "eq_score": 3.75,
+  "eq_scored": 10,
+  "eq_expected": 10,
+  "retail_passed": 8,
+  "retail_finished": 10,
+  "retail_expected": 10,
+  "candidate_calls": 148,
+  "candidate_budget_or_format_failures": 0,
+  "judge_calls": 70,
+  "judge_model": "gpt-6.1-sol",
+  "judge_effort": "xhigh",
+  "performance": {
+    "eq10": {
+      "first_content_seconds": {
+        "n": 38,
+        "mean": 0.250606893181133,
+        "p50": 0.1535066760116024,
+        "p95": 0.6318759965957724,
+        "min": 0.05282496998552233,
+        "max": 0.687956818001112
+      },
+      "wall_seconds": {
+        "n": 38,
+        "mean": 37.30516646191934,
+        "p50": 36.17018086698954,
+        "p95": 45.46298905019066,
+        "min": 28.94120252097491,
+        "max": 49.41449304798152
+      },
+      "decode_tokens_per_second": {
+        "n": 38,
+        "mean": 32.89304016069711,
+        "p50": 32.99750056080159,
+        "p95": 34.887794314174464,
+        "min": 30.545107224928593,
+        "max": 34.90490962750989
+      },
+      "prompt_processing_seconds": {
+        "n": 38,
+        "mean": 0.15758573684210528,
+        "p50": 0.131452,
+        "p95": 0.39567849999999993,
+        "min": 0.048723,
+        "max": 0.5219320000000001
+      },
+      "candidate_attempts": 38,
+      "tool_only_calls": 0
+    },
+    "retail10": {
+      "first_content_seconds": {
+        "n": 61,
+        "mean": 0.43690623387171446,
+        "p50": 0.19440127903362736,
+        "p95": 1.2227990590035915,
+        "min": 0.051299952960107476,
+        "max": 2.5548202490317635
+      },
+      "wall_seconds": {
+        "n": 110,
+        "mean": 7.136281145455062,
+        "p50": 4.238113239000086,
+        "p95": 23.011016105985615,
+        "min": 1.3010374479927123,
+        "max": 36.182380021957215
+      },
+      "decode_tokens_per_second": {
+        "n": 110,
+        "mean": 29.8684809442052,
+        "p50": 30.00933555535057,
+        "p95": 31.311304175440927,
+        "min": 26.917838000465718,
+        "max": 31.355116539823975
+      },
+      "prompt_processing_seconds": {
+        "n": 110,
+        "mean": 0.24191411818181818,
+        "p50": 0.0612935,
+        "p95": 0.8795847999999998,
+        "min": 0.037009,
+        "max": 2.059053
+      },
+      "candidate_attempts": 110,
+      "tool_only_calls": 49
+    }
+  },
+  "peak_gpu_mib": 9538,
+  "peak_gpu_gib": 9.314453125,
+  "peak_gpu_sample": {
+    "utc": "2026-12-10T09:16:46.772249+00:00",
+    "gpu_used_mib": "9538",
+    "gpu_free_mib": "6413",
+    "host_available_kib": "15641012"
+  },
+  "resource_samples": 1621,
+  "minimum_host_available_gib": 14.413719177246094,
+  "gpu_baseline_mib": 2,
+  "resource_sample_seconds": 2,
+  "runtime_observations": [
+    "llama_model_loader: - type q8_0:  156 tensors",
+    "print_info: model params          = 4.17 B",
+    "load_tensors: offloaded 45/45 layers to GPU",
+    "load_tensors:   CPU_Mapped model buffer size =   517.17 MiB",
+    "load_tensors:        CUDA0 model buffer size =  3708.39 MiB",
+    "llama_context:  CUDA_Host  output buffer size =     0.63 MiB",
+    "llama_kv_cache:      CUDA0 KV buffer size =  5632.00 MiB",
+    "sched_reserve:      CUDA0 compute buffer size =    29.75 MiB",
+    "sched_reserve:  CUDA_Host compute buffer size =    14.00 MiB"
+  ],
+  "historical_gpu_residency_matched": false,
+  "bf16_controls_matched": [
+    "context",
+    "kv_cache",
+    "non_thinking",
+    "fixture_sha256",
+    "eq_output_cap",
+    "eq_deadline_seconds",
+    "retail_output_cap",
+    "retail_deadline_seconds",
+    "retail_task_seconds",
+    "retail_max_steps",
+    "candidate_seed",
+    "eq_dialogue_temperature",
+    "eq_dialogue_min_p",
+    "eq_debrief_temperature",
+    "eq_debrief_min_p",
+    "retail_temperature",
+    "retail_min_p",
+    "top_p",
+    "top_k",
+    "repeat_penalty",
+    "presence_penalty",
+    "judge",
+    "runtime",
+    "gpu_baseline_mib"
+  ],
+  "retail_config_differences_from_33b": [
+    "llm_agent"
+  ],
+  "official_leaderboard_score": false,
+  "voice_latency_measured": false,
+  "cleanup_verified": true
+}

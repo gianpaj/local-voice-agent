@@ -2,6 +2,9 @@
 
 ## Recorded results
 
+**8-bit follow-up:** [Nanbeige4.3-3B Q8_0 — 3.75/20 EQ, 8/10 retail, 30.01 retail decode tokens/s and 9.31 GiB peak](results/nanbeige-3b-q8-2026-12-10/RESULTS.md).
+Same F16 KV/runtime/settings as BF16; interactive histories still differ.
+
 **New follow-up:** [Nanbeige4.3-3B BF16 — 3.48/20 EQ, 10/10 retail, 12.52 GiB sampled peak](results/nanbeige-3b-bf16-2026-12-09/RESULTS.md).
 Historical Qwen/33B evidence below is unchanged; runtime, KV precision and speech-model residency differ.
 
